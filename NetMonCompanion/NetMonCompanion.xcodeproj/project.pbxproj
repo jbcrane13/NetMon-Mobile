@@ -1,0 +1,712 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000E79C18CA6DBA09D63CEC0 /* GlassCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30FE7D2C438DDB98CC8DE72 /* GlassCard.swift */; };
+		05E0418175EE4771E1C37834 /* CompanionMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 887DE09E5C20E720F5B79D7F /* CompanionMessage.swift */; };
+		085D456E2485B5353DBF33DF /* NetworkServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9507CAA7CBBA9279705C1742 /* NetworkServiceTests.swift */; };
+		11FEE9AC3985212FD21C09F5 /* CompanionMessageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02535C4A90376214A6EB3A7D /* CompanionMessageTests.swift */; };
+		1B16BEB631DE3A15FBB31AAC /* MapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8F9AF8122D32D3E7F84B100 /* MapViewModel.swift */; };
+		1ECFC583941626AC4EDA4DD1 /* TargetStatistics.swift in Sources */ = {isa = PBXBuildFile; fileRef = E50E5D0EAC809FC5D94B387A /* TargetStatistics.swift */; };
+		2295B91F484BC44915FD674A /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BB988A48ED444F845C7B7A9 /* DashboardViewModel.swift */; };
+		268BE3FD331962C106ADF815 /* DiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F8723BF98AEEE317A5E3352 /* DiscoveryService.swift */; };
+		4983F4C9E38074769BFBB3A2 /* ConnectionType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C13E5135A12D723903AB5B8 /* ConnectionType.swift */; };
+		52651E60DA591B3BE5C2D3A8 /* LocalDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB74F8232A8AF4846B192E0 /* LocalDevice.swift */; };
+		55B488CB2740DFBA475B0560 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3917E602D96F62570D0BDA6E /* ContentView.swift */; };
+		745C4A339FF16C3A32C15CB0 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89B8512032ABCD85EE0E26AB /* DashboardView.swift */; };
+		99B5220B0FA582A8A35CE564 /* PingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D402A429D62F1A05AA4D808 /* PingService.swift */; };
+		9AEEA602A072CE39DC3B2777 /* NetworkServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB94B5F1C10E0EA209173828 /* NetworkServiceProtocol.swift */; };
+		9D45326451D321FFB46ADFC6 /* MonitoringTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5B5240965E92637051D59D /* MonitoringTarget.swift */; };
+		AB35B94A6ED98D960D6F3919 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14AB5D2CEB3A3FC009265DEC /* NetworkService.swift */; };
+		AD42110BFD69DC613B404298 /* StatisticsPeriodType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 310218291FC67C33201D577F /* StatisticsPeriodType.swift */; };
+		BCB4F93C960EC380827002BB /* TargetStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90027CF1333A4FFE205A46C /* TargetStatus.swift */; };
+		BCB6D12984AE53ABDBA17FD7 /* NetMonCompanionUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E0A3D4505521A5A1A0A14 /* NetMonCompanionUITests.swift */; };
+		C9B77BCD722EDE67B0571DD2 /* DiscoveryServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7251241D5658A4EEF1825C /* DiscoveryServiceProtocol.swift */; };
+		D2614F4033310A790E5A1C57 /* NetMonCompanionApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C99EF7C04C06F3CE4E339A46 /* NetMonCompanionApp.swift */; };
+		D70E60DAD87F2EC38F3FA117 /* CompanionServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0049E63458B6D9FF4DB5E97A /* CompanionServiceProtocol.swift */; };
+		D71D67FF9835A415615D53A0 /* CompanionClientService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EEE01C6740D6EC597173892 /* CompanionClientService.swift */; };
+		DD00A9AFCC69CAF19DD26E48 /* NetworkMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18AC06D0E63BC80230452246 /* NetworkMapView.swift */; };
+		DEFACDA3D9DFE44EB55116B1 /* ToolsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5FB2207493DE0B30B415E6 /* ToolsViewModel.swift */; };
+		E3FE3F30E2F7CDFE1B51D0B3 /* PingServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709D930EBC10F52E1F51E5A9 /* PingServiceProtocol.swift */; };
+		EBC07D05593FA86C60C88367 /* DeviceType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55811CEFC32CB960C0CB50FC /* DeviceType.swift */; };
+		F6379EAA8F036F56B300C9F8 /* TargetProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 585959EE3264A4919ABCA883 /* TargetProtocol.swift */; };
+		F73DAF7EB6E0D85C405C50BE /* ToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A767E248F74B00B18528D7EF /* ToolsView.swift */; };
+		FED93B655F770123C09889E9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A93D828946169831C2C84CA /* SettingsView.swift */; };
+		FFF43099A577DDBE77B17775 /* PingServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62336CE4901A64CB8EDC417D /* PingServiceTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7A0994A77122A7DE0973A3C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7308B1320F503139A5897D93 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FED598383DB8292BB65CB62A;
+			remoteInfo = NetMonCompanion;
+		};
+		9E051E9168D330DFE7559C44 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7308B1320F503139A5897D93 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FED598383DB8292BB65CB62A;
+			remoteInfo = NetMonCompanion;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0049E63458B6D9FF4DB5E97A /* CompanionServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionServiceProtocol.swift; sourceTree = "<group>"; };
+		02535C4A90376214A6EB3A7D /* CompanionMessageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionMessageTests.swift; sourceTree = "<group>"; };
+		0A93D828946169831C2C84CA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		14AB5D2CEB3A3FC009265DEC /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		18AC06D0E63BC80230452246 /* NetworkMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMapView.swift; sourceTree = "<group>"; };
+		2D402A429D62F1A05AA4D808 /* PingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingService.swift; sourceTree = "<group>"; };
+		2F8723BF98AEEE317A5E3352 /* DiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryService.swift; sourceTree = "<group>"; };
+		310218291FC67C33201D577F /* StatisticsPeriodType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsPeriodType.swift; sourceTree = "<group>"; };
+		3775D5E9248C8EE5F045FF90 /* NetMonCompanionUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NetMonCompanionUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3917E602D96F62570D0BDA6E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		39E5CEC5AC398F789901168B /* NetMonCompanion.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = NetMonCompanion.entitlements; sourceTree = "<group>"; };
+		4C13E5135A12D723903AB5B8 /* ConnectionType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionType.swift; sourceTree = "<group>"; };
+		55811CEFC32CB960C0CB50FC /* DeviceType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceType.swift; sourceTree = "<group>"; };
+		585959EE3264A4919ABCA883 /* TargetProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetProtocol.swift; sourceTree = "<group>"; };
+		5EEE01C6740D6EC597173892 /* CompanionClientService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionClientService.swift; sourceTree = "<group>"; };
+		62336CE4901A64CB8EDC417D /* PingServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingServiceTests.swift; sourceTree = "<group>"; };
+		6BB988A48ED444F845C7B7A9 /* DashboardViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		6C5FB2207493DE0B30B415E6 /* ToolsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsViewModel.swift; sourceTree = "<group>"; };
+		709D930EBC10F52E1F51E5A9 /* PingServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PingServiceProtocol.swift; sourceTree = "<group>"; };
+		887DE09E5C20E720F5B79D7F /* CompanionMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionMessage.swift; sourceTree = "<group>"; };
+		89B8512032ABCD85EE0E26AB /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		8F3E0A3D4505521A5A1A0A14 /* NetMonCompanionUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetMonCompanionUITests.swift; sourceTree = "<group>"; };
+		9507CAA7CBBA9279705C1742 /* NetworkServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkServiceTests.swift; sourceTree = "<group>"; };
+		A767E248F74B00B18528D7EF /* ToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolsView.swift; sourceTree = "<group>"; };
+		AB94B5F1C10E0EA209173828 /* NetworkServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkServiceProtocol.swift; sourceTree = "<group>"; };
+		B1B2A79D18EFBE56D4B86E1B /* NetMonCompanion.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NetMonCompanion.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB7251241D5658A4EEF1825C /* DiscoveryServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryServiceProtocol.swift; sourceTree = "<group>"; };
+		BCB74F8232A8AF4846B192E0 /* LocalDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalDevice.swift; sourceTree = "<group>"; };
+		C99EF7C04C06F3CE4E339A46 /* NetMonCompanionApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetMonCompanionApp.swift; sourceTree = "<group>"; };
+		CE5B5240965E92637051D59D /* MonitoringTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MonitoringTarget.swift; sourceTree = "<group>"; };
+		D90027CF1333A4FFE205A46C /* TargetStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetStatus.swift; sourceTree = "<group>"; };
+		E50E5D0EAC809FC5D94B387A /* TargetStatistics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetStatistics.swift; sourceTree = "<group>"; };
+		E8F9AF8122D32D3E7F84B100 /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewModel.swift; sourceTree = "<group>"; };
+		F30FE7D2C438DDB98CC8DE72 /* GlassCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassCard.swift; sourceTree = "<group>"; };
+		FC218C7D300C2BB6904BC6BE /* NetMonCompanionTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = NetMonCompanionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		137CDFD8ED67E1678120ADD1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EC06F070E06FC42A7C7B6B1B /* Components */,
+				8D7C8876033CB779BA44B8F0 /* Dashboard */,
+				47B0175860C4F42B4C732E54 /* Map */,
+				9E4353CE5A46D80697FA5A9F /* Settings */,
+				352DB410827609CF055C965E /* Tools */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		31D1B5E6AB669A99CAE1AE15 = {
+			isa = PBXGroup;
+			children = (
+				ED71D0EA01BA334DA23BEEE0 /* NetMonCompanion */,
+				7D964B7FACC5600DF58FAC5F /* NetMonCompanionTests */,
+				8719F6CECDE5C8090E916147 /* NetMonCompanionUITests */,
+				4B3FA71E417D6C80F74EA146 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		352DB410827609CF055C965E /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				A767E248F74B00B18528D7EF /* ToolsView.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		47B0175860C4F42B4C732E54 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				18AC06D0E63BC80230452246 /* NetworkMapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		4B3FA71E417D6C80F74EA146 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B1B2A79D18EFBE56D4B86E1B /* NetMonCompanion.app */,
+				FC218C7D300C2BB6904BC6BE /* NetMonCompanionTests.xctest */,
+				3775D5E9248C8EE5F045FF90 /* NetMonCompanionUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6BB90DA36DA4C354504F0283 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6BB988A48ED444F845C7B7A9 /* DashboardViewModel.swift */,
+				E8F9AF8122D32D3E7F84B100 /* MapViewModel.swift */,
+				6C5FB2207493DE0B30B415E6 /* ToolsViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7D964B7FACC5600DF58FAC5F /* NetMonCompanionTests */ = {
+			isa = PBXGroup;
+			children = (
+				02535C4A90376214A6EB3A7D /* CompanionMessageTests.swift */,
+				9507CAA7CBBA9279705C1742 /* NetworkServiceTests.swift */,
+				62336CE4901A64CB8EDC417D /* PingServiceTests.swift */,
+			);
+			path = NetMonCompanionTests;
+			sourceTree = "<group>";
+		};
+		8719F6CECDE5C8090E916147 /* NetMonCompanionUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8F3E0A3D4505521A5A1A0A14 /* NetMonCompanionUITests.swift */,
+			);
+			path = NetMonCompanionUITests;
+			sourceTree = "<group>";
+		};
+		8D7C8876033CB779BA44B8F0 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				89B8512032ABCD85EE0E26AB /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		9E4353CE5A46D80697FA5A9F /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				0A93D828946169831C2C84CA /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A6BD94EFC083C2589C06C58D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				5EEE01C6740D6EC597173892 /* CompanionClientService.swift */,
+				0049E63458B6D9FF4DB5E97A /* CompanionServiceProtocol.swift */,
+				2F8723BF98AEEE317A5E3352 /* DiscoveryService.swift */,
+				BB7251241D5658A4EEF1825C /* DiscoveryServiceProtocol.swift */,
+				14AB5D2CEB3A3FC009265DEC /* NetworkService.swift */,
+				AB94B5F1C10E0EA209173828 /* NetworkServiceProtocol.swift */,
+				2D402A429D62F1A05AA4D808 /* PingService.swift */,
+				709D930EBC10F52E1F51E5A9 /* PingServiceProtocol.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C2383AD6B45CADE05AB5370F /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				887DE09E5C20E720F5B79D7F /* CompanionMessage.swift */,
+				4C13E5135A12D723903AB5B8 /* ConnectionType.swift */,
+				55811CEFC32CB960C0CB50FC /* DeviceType.swift */,
+				BCB74F8232A8AF4846B192E0 /* LocalDevice.swift */,
+				CE5B5240965E92637051D59D /* MonitoringTarget.swift */,
+				310218291FC67C33201D577F /* StatisticsPeriodType.swift */,
+				585959EE3264A4919ABCA883 /* TargetProtocol.swift */,
+				E50E5D0EAC809FC5D94B387A /* TargetStatistics.swift */,
+				D90027CF1333A4FFE205A46C /* TargetStatus.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EC06F070E06FC42A7C7B6B1B /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F30FE7D2C438DDB98CC8DE72 /* GlassCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		ED71D0EA01BA334DA23BEEE0 /* NetMonCompanion */ = {
+			isa = PBXGroup;
+			children = (
+				3917E602D96F62570D0BDA6E /* ContentView.swift */,
+				39E5CEC5AC398F789901168B /* NetMonCompanion.entitlements */,
+				C99EF7C04C06F3CE4E339A46 /* NetMonCompanionApp.swift */,
+				C2383AD6B45CADE05AB5370F /* Models */,
+				A6BD94EFC083C2589C06C58D /* Services */,
+				6BB90DA36DA4C354504F0283 /* ViewModels */,
+				137CDFD8ED67E1678120ADD1 /* Views */,
+			);
+			path = NetMonCompanion;
+			sourceTree = "<group>";
+		};
+		"TEMP_7FD793F9-58F5-4AE4-A1E4-0E5C7829659C" /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		"TEMP_F741CFC7-7690-49A4-A94E-3368CE7A3BC5" /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3DD7A21D9F4D1EE562949450 /* NetMonCompanionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0BB67BF9CF7FAF4F40A8D7C8 /* Build configuration list for PBXNativeTarget "NetMonCompanionTests" */;
+			buildPhases = (
+				EE0E44662A04D73A01896F35 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1258EF5B373F6930B46497C6 /* PBXTargetDependency */,
+			);
+			name = NetMonCompanionTests;
+			packageProductDependencies = (
+			);
+			productName = NetMonCompanionTests;
+			productReference = FC218C7D300C2BB6904BC6BE /* NetMonCompanionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		872F10733FA7976F8DFB0A3A /* NetMonCompanionUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E602C5CAE7B41A29E1A9409E /* Build configuration list for PBXNativeTarget "NetMonCompanionUITests" */;
+			buildPhases = (
+				26FD3493818EF61E6E8C97A1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C95C9EA451A98EAAB4E5CBD8 /* PBXTargetDependency */,
+			);
+			name = NetMonCompanionUITests;
+			packageProductDependencies = (
+			);
+			productName = NetMonCompanionUITests;
+			productReference = 3775D5E9248C8EE5F045FF90 /* NetMonCompanionUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		FED598383DB8292BB65CB62A /* NetMonCompanion */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 85BB7C78C20F041BE3B3A2FA /* Build configuration list for PBXNativeTarget "NetMonCompanion" */;
+			buildPhases = (
+				9E3221856DE270F4EF011552 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NetMonCompanion;
+			packageProductDependencies = (
+			);
+			productName = NetMonCompanion;
+			productReference = B1B2A79D18EFBE56D4B86E1B /* NetMonCompanion.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7308B1320F503139A5897D93 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					872F10733FA7976F8DFB0A3A = {
+						TestTargetID = FED598383DB8292BB65CB62A;
+					};
+					FED598383DB8292BB65CB62A = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 8DDA3CF0029DF88EE0DA1EB2 /* Build configuration list for PBXProject "NetMonCompanion" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 31D1B5E6AB669A99CAE1AE15;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FED598383DB8292BB65CB62A /* NetMonCompanion */,
+				3DD7A21D9F4D1EE562949450 /* NetMonCompanionTests */,
+				872F10733FA7976F8DFB0A3A /* NetMonCompanionUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		26FD3493818EF61E6E8C97A1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCB6D12984AE53ABDBA17FD7 /* NetMonCompanionUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E3221856DE270F4EF011552 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D71D67FF9835A415615D53A0 /* CompanionClientService.swift in Sources */,
+				05E0418175EE4771E1C37834 /* CompanionMessage.swift in Sources */,
+				D70E60DAD87F2EC38F3FA117 /* CompanionServiceProtocol.swift in Sources */,
+				4983F4C9E38074769BFBB3A2 /* ConnectionType.swift in Sources */,
+				55B488CB2740DFBA475B0560 /* ContentView.swift in Sources */,
+				745C4A339FF16C3A32C15CB0 /* DashboardView.swift in Sources */,
+				2295B91F484BC44915FD674A /* DashboardViewModel.swift in Sources */,
+				EBC07D05593FA86C60C88367 /* DeviceType.swift in Sources */,
+				268BE3FD331962C106ADF815 /* DiscoveryService.swift in Sources */,
+				C9B77BCD722EDE67B0571DD2 /* DiscoveryServiceProtocol.swift in Sources */,
+				000E79C18CA6DBA09D63CEC0 /* GlassCard.swift in Sources */,
+				52651E60DA591B3BE5C2D3A8 /* LocalDevice.swift in Sources */,
+				1B16BEB631DE3A15FBB31AAC /* MapViewModel.swift in Sources */,
+				9D45326451D321FFB46ADFC6 /* MonitoringTarget.swift in Sources */,
+				D2614F4033310A790E5A1C57 /* NetMonCompanionApp.swift in Sources */,
+				DD00A9AFCC69CAF19DD26E48 /* NetworkMapView.swift in Sources */,
+				AB35B94A6ED98D960D6F3919 /* NetworkService.swift in Sources */,
+				9AEEA602A072CE39DC3B2777 /* NetworkServiceProtocol.swift in Sources */,
+				99B5220B0FA582A8A35CE564 /* PingService.swift in Sources */,
+				E3FE3F30E2F7CDFE1B51D0B3 /* PingServiceProtocol.swift in Sources */,
+				FED93B655F770123C09889E9 /* SettingsView.swift in Sources */,
+				AD42110BFD69DC613B404298 /* StatisticsPeriodType.swift in Sources */,
+				F6379EAA8F036F56B300C9F8 /* TargetProtocol.swift in Sources */,
+				1ECFC583941626AC4EDA4DD1 /* TargetStatistics.swift in Sources */,
+				BCB4F93C960EC380827002BB /* TargetStatus.swift in Sources */,
+				F73DAF7EB6E0D85C405C50BE /* ToolsView.swift in Sources */,
+				DEFACDA3D9DFE44EB55116B1 /* ToolsViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0E44662A04D73A01896F35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				11FEE9AC3985212FD21C09F5 /* CompanionMessageTests.swift in Sources */,
+				085D456E2485B5353DBF33DF /* NetworkServiceTests.swift in Sources */,
+				FFF43099A577DDBE77B17775 /* PingServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1258EF5B373F6930B46497C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FED598383DB8292BB65CB62A /* NetMonCompanion */;
+			targetProxy = 7A0994A77122A7DE0973A3C0 /* PBXContainerItemProxy */;
+		};
+		C95C9EA451A98EAAB4E5CBD8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FED598383DB8292BB65CB62A /* NetMonCompanion */;
+			targetProxy = 9E051E9168D330DFE7559C44 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2645D17D37727CCCC9D7EF87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NetMonCompanion/NetMonCompanion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBonjourServices = _netmon._tcp;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "NetMon needs local network access to discover devices and connect to your Mac running NetMon.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "NetMon needs location access to display your WiFi network name.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netmon.companion;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		51774177061B80BB5C819E86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netmon.companion.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NetMonCompanion;
+			};
+			name = Debug;
+		};
+		6758B07D3A11B8720F1499C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		74A713066EE3CAE4F1209291 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		819BDA566C1767006AE85E29 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netmon.companion.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NetMonCompanion.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NetMonCompanion";
+			};
+			name = Release;
+		};
+		98553F24A5139ECE62A0BF59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netmon.companion.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NetMonCompanion;
+			};
+			name = Release;
+		};
+		C84513F254182A2C96BFF546 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netmon.companion.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NetMonCompanion.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/NetMonCompanion";
+			};
+			name = Debug;
+		};
+		F427A2F96BC007CFC3816F87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = NetMonCompanion/NetMonCompanion.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBonjourServices = _netmon._tcp;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "NetMon needs local network access to discover devices and connect to your Mac running NetMon.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "NetMon needs location access to display your WiFi network name.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.netmon.companion;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0BB67BF9CF7FAF4F40A8D7C8 /* Build configuration list for PBXNativeTarget "NetMonCompanionTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C84513F254182A2C96BFF546 /* Debug */,
+				819BDA566C1767006AE85E29 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		85BB7C78C20F041BE3B3A2FA /* Build configuration list for PBXNativeTarget "NetMonCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F427A2F96BC007CFC3816F87 /* Debug */,
+				2645D17D37727CCCC9D7EF87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DDA3CF0029DF88EE0DA1EB2 /* Build configuration list for PBXProject "NetMonCompanion" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6758B07D3A11B8720F1499C1 /* Debug */,
+				74A713066EE3CAE4F1209291 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E602C5CAE7B41A29E1A9409E /* Build configuration list for PBXNativeTarget "NetMonCompanionUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51774177061B80BB5C819E86 /* Debug */,
+				98553F24A5139ECE62A0BF59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7308B1320F503139A5897D93 /* Project object */;
+}
